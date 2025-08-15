@@ -1,0 +1,63 @@
+<tui-badged-content>
+  <img
+    alt=""
+    size="s"
+    tuiBadge
+    tuiSlot="bottom"
+    [src]="
+      flags.get(language.value ?? '') || flags.get(switcher.language) | tuiFlag
+    "
+  />
+
+  <button
+    appearance="outline-grayscale"
+    size="s"
+    tuiButtonSelect
+    tuiIconButton
+    type="button"
+    [formControl]="language"
+    [iconStart]="icons.languages"
+  >
+    <tui-data-list *tuiTextfieldDropdown>
+      <!-- <tui-opt-group>
+        @for (name of names; track $index) {
+        <a
+          new
+          tuiOption
+          type="button"
+          [value]="name | titlecase"
+          (click)="setLang(name)"
+          i18n
+        >
+          <img alt="" class="t-flag" [src]="flags.get(name) | tuiFlag" />
+          {{ name | titlecase }}
+        </a>
+        }
+      </tui-opt-group> -->
+
+      <tui-opt-group>
+        <a
+          new
+          tuiOption
+          type="button"
+          [value]="names[1] | titlecase"
+          (click)="setLang(names[1])"
+          i18n
+        >
+          <img alt="" class="t-flag" [src]="flags.get(names[1]) | tuiFlag" />
+          English
+        </a>
+        <a
+          new
+          tuiOption
+          type="button"
+          [value]="names[0] | titlecase"
+          (click)="setLang(names[0])"
+        >
+          <img alt="" class="t-flag" [src]="flags.get(names[0]) | tuiFlag" />
+          <span i18n>Arabic</span>
+        </a>
+      </tui-opt-group>
+    </tui-data-list>
+  </button>
+</tui-badged-content>

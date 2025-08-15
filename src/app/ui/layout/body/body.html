@@ -1,0 +1,28 @@
+<app-navbar></app-navbar>
+
+<!-- Translation -->
+<h1 i18n>Shady</h1>
+
+<div></div>
+
+<!-- signalStore -->
+<main class="main">
+  @for (post of postsStore.posts() ; track $index) {
+  <div class="post" (click)="removePost(post.id)">
+    <div>
+      <span>{{ post.id }}</span>
+      <span>{{ post.title }}</span>
+    </div>
+  </div>
+  }
+  <button (click)="addPost('add', 2)">Add Post</button>
+</main>
+
+<!-- Taiga UI -->
+
+<section>
+  <app-generic-sheet></app-generic-sheet>
+  <app-confirm-dialog></app-confirm-dialog>
+</section>
+
+<app-footer />

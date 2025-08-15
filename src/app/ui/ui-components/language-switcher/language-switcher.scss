@@ -1,0 +1,21 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 40px;
+}
+tui-badged-content {
+  width: 100%;
+}
+section {
+  --tui-duration: 5000ms;
+}
+
+footer {
+  display: flex;
+  gap: 1.25rem;
+
+  button {
+    flex: 1;
+  }
+}

@@ -1,0 +1,63 @@
+<header class="web">
+  <div class="top-bar">
+    <tui-app-bar size="l">
+      <span tuiSlot="left" type="button">Logo</span>
+      <div class="center">
+        <ul>
+          <li>L1</li>
+          <li>L2</li>
+          <li>L3</li>
+        </ul>
+      </div>
+      <div class="right-side" tuiSlot="right">
+        <app-theme-switcher></app-theme-switcher>
+        <app-language-switcher></app-language-switcher>
+      </div>
+    </tui-app-bar>
+  </div>
+</header>
+
+<header class="mobile">
+  <nav tuiTabBar>
+    <a
+      icon="@tui.ellipsis"
+      routerLinkActive
+      tuiTabBarItem
+      [routerLink]="routes.Breadcrumbs"
+    >
+      Breadcrumbs
+    </a>
+    <a
+      icon="@tui.code"
+      routerLinkActive
+      tuiTabBarItem
+      [routerLink]="routes.Pagination"
+    >
+      Pagination
+    </a>
+    <!-- <a
+      icon="@tui.terminal"
+      routerLinkActive
+      tuiTabBarItem
+      [routerLink]="routes.Stepper"
+    >
+      Stepper
+    </a>
+    <a
+      icon="@tui.minus"
+      routerLinkActive
+      tuiTabBarItem
+      [routerLink]="routes.TabBar"
+    >
+      TabBar
+    </a> -->
+    <a
+      icon="@tui.menu"
+      routerLinkActive
+      tuiTabBarItem
+      [routerLink]="routes.Tabs"
+    >
+      Tabs
+    </a>
+  </nav>
+</header>
